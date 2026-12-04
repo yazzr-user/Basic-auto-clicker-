@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Sonic Clicker</string>
+    <string name="accessibility_service_label">Sonic Smart Auto Clicker</string>
+    <string name="accessibility_service_description">Enables precision tap &amp; swipe gesture dispatch, foreground app detection, and on-screen node inspection for Route + Fare conditional automation. No data leaves your device.</string>
+    <string name="widget_name">Sonic Quick Control</string>
+    <string name="widget_description">Quickly start, pause, or emergency-stop Sonic Clicker automation from your home screen.</string>
+    <string name="notification_channel_id">sonic_automation_channel</string>
+    <string name="notification_channel_name">Automation Engine Status</string>
+</resources>

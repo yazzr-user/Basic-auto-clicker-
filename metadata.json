@@ -1,0 +1,6 @@
+{
+  "name": "Sonic Clicker",
+  "description": "Smart auto clicker, multi-point swipe sequencer, and route + fare conditional automation with Accessibility & ML Kit OCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
